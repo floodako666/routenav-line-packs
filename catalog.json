@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "sourceFileName": "063 SANTA EUGENIA-FELIPE II.kml",
+      "packVersion": "875dd2f14d5676a9",
+      "packHash": "8a1b53442b8dd6abf08015ce50e57be41f2588dd5325fc884cc2a8db466810ed",
+      "packUrl": "https://floodako666.github.io/routenav-line-packs/063-santa-eugenia-felipe-ii/875dd2f14d5676a9/pack.json",
+      "audioBaseUrl": "https://floodako666.github.io/routenav-line-packs/063-santa-eugenia-felipe-ii/875dd2f14d5676a9/audio"
+    },
+    {
+      "sourceFileName": "063 FELIPE II-SANTA EUGENIA.kml",
+      "packVersion": "368871afb60aef2c",
+      "packHash": "c2a87bb10f1c5d259d118aedf41ca45197e770569607ba3bb10ded6919ff614f",
+      "packUrl": "https://floodako666.github.io/routenav-line-packs/063-felipe-ii-santa-eugenia/368871afb60aef2c/pack.json",
+      "audioBaseUrl": "https://floodako666.github.io/routenav-line-packs/063-felipe-ii-santa-eugenia/368871afb60aef2c/audio"
+    },
+    {
+      "sourceFileName": "063 obraaCasal SANTA EUGENIA-FELIPE II.kml",
+      "packVersion": "0bdf5e2fc1ad64eb",
+      "packHash": "f568bb5eaba5ff445bbea2e61ec45450121a70b507f4bd8c7d03ab43a78c1167",
+      "packUrl": "https://floodako666.github.io/routenav-line-packs/063-obraacasal-santa-eugenia-felipe-ii/0bdf5e2fc1ad64eb/pack.json",
+      "audioBaseUrl": "https://floodako666.github.io/routenav-line-packs/063-obraacasal-santa-eugenia-felipe-ii/0bdf5e2fc1ad64eb/audio"
+    },
+    {
+      "sourceFileName": "063 obraaCasal FELIPE II-SANTA EUGENIA.kml",
+      "packVersion": "5e974e81098cc739",
+      "packHash": "c8d26649ead50ce35eb1331939023cef427102e2e61efbb6dd26aa49d67db4c4",
+      "packUrl": "https://floodako666.github.io/routenav-line-packs/063-obraacasal-felipe-ii-santa-eugenia/5e974e81098cc739/pack.json",
+      "audioBaseUrl": "https://floodako666.github.io/routenav-line-packs/063-obraacasal-felipe-ii-santa-eugenia/5e974e81098cc739/audio"
+    }
+  ]
+}
