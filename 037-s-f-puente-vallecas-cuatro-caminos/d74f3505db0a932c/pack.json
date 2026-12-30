@@ -1,0 +1,1097 @@
+{
+  "schema": 1,
+  "lineKey": "037(S-F) PUENTE VALLECAS-CUATRO CAMINOS",
+  "sourceFileName": "037(S-F) PUENTE VALLECAS-CUATRO CAMINOS.kml",
+  "sourceDriveId": "1P8qjV8sEYCYFENyBBHSy1VvLSFai61MH",
+  "sourceSha256": "d74f3505db0a932c64648909840ad4417516ecb390425ac9ca32daf6ee924839",
+  "packVersion": "d74f3505db0a932c",
+  "packHash": "25609ac7722536076be01965cd7511aaf28cdb275105825197b60c2ad74272ee",
+  "voiceId": "Oi4p1JMzTbLtyPAFyI2g",
+  "polyline": [
+    {
+      "lat": 40.39822699672383,
+      "lon": -3.66970226087136,
+      "cum_m": 0
+    },
+    {
+      "lat": 40.39800289529847,
+      "lon": -3.669271932627931,
+      "cum_m": 44.15
+    },
+    {
+      "lat": 40.39823509890215,
+      "lon": -3.669056256977142,
+      "cum_m": 75.77
+    },
+    {
+      "lat": 40.39862694778356,
+      "lon": -3.669766903869045,
+      "cum_m": 150.07
+    },
+    {
+      "lat": 40.39889505158241,
+      "lon": -3.670277150757666,
+      "cum_m": 202.56
+    },
+    {
+      "lat": 40.39947198397113,
+      "lon": -3.671350748840871,
+      "cum_m": 313.83
+    },
+    {
+      "lat": 40.40019555553876,
+      "lon": -3.672753347145391,
+      "cum_m": 457.29
+    },
+    {
+      "lat": 40.4011200483048,
+      "lon": -3.674491772734743,
+      "cum_m": 636.84
+    },
+    {
+      "lat": 40.40145754467309,
+      "lon": -3.675106844650252,
+      "cum_m": 701.03
+    },
+    {
+      "lat": 40.40213181093748,
+      "lon": -3.676365842704732,
+      "cum_m": 831.36
+    },
+    {
+      "lat": 40.40300793664363,
+      "lon": -3.678013855919776,
+      "cum_m": 1001.55
+    },
+    {
+      "lat": 40.40359976171325,
+      "lon": -3.679118932521742,
+      "cum_m": 1115.95
+    },
+    {
+      "lat": 40.40382898281881,
+      "lon": -3.679590556993539,
+      "cum_m": 1163.32
+    },
+    {
+      "lat": 40.40413633926666,
+      "lon": -3.680402856765315,
+      "cum_m": 1240.13
+    },
+    {
+      "lat": 40.40473261398646,
+      "lon": -3.681888744125308,
+      "cum_m": 1382.34
+    },
+    {
+      "lat": 40.40493170812215,
+      "lon": -3.682452231105894,
+      "cum_m": 1434.94
+    },
+    {
+      "lat": 40.40524313981515,
+      "lon": -3.683596457860709,
+      "cum_m": 1537.83
+    },
+    {
+      "lat": 40.40565241287996,
+      "lon": -3.685193830386972,
+      "cum_m": 1680.53
+    },
+    {
+      "lat": 40.40604607247439,
+      "lon": -3.68664831495185,
+      "cum_m": 1811.24
+    },
+    {
+      "lat": 40.40611543104087,
+      "lon": -3.686805016068433,
+      "cum_m": 1826.58
+    },
+    {
+      "lat": 40.40618671719287,
+      "lon": -3.686937082039172,
+      "cum_m": 1840.29
+    },
+    {
+      "lat": 40.40628109339635,
+      "lon": -3.687070949545563,
+      "cum_m": 1855.74
+    },
+    {
+      "lat": 40.40647174951557,
+      "lon": -3.687345265121337,
+      "cum_m": 1887.18
+    },
+    {
+      "lat": 40.40657283431,
+      "lon": -3.687573372930488,
+      "cum_m": 1909.53
+    },
+    {
+      "lat": 40.40669790801336,
+      "lon": -3.687914223356103,
+      "cum_m": 1941.57
+    },
+    {
+      "lat": 40.40710441354434,
+      "lon": -3.688594333525285,
+      "cum_m": 2014.77
+    },
+    {
+      "lat": 40.40809960891002,
+      "lon": -3.688573300810485,
+      "cum_m": 2125.45
+    },
+    {
+      "lat": 40.40930762329017,
+      "lon": -3.688598113608172,
+      "cum_m": 2259.79
+    },
+    {
+      "lat": 40.41316145493067,
+      "lon": -3.688751307930229,
+      "cum_m": 2688.51
+    },
+    {
+      "lat": 40.41512416686039,
+      "lon": -3.68884336482027,
+      "cum_m": 2906.9
+    },
+    {
+      "lat": 40.41569352069767,
+      "lon": -3.688883894071096,
+      "cum_m": 2970.3
+    },
+    {
+      "lat": 40.4159091786949,
+      "lon": -3.68893801247933,
+      "cum_m": 2994.71
+    },
+    {
+      "lat": 40.4165341177666,
+      "lon": -3.688961414135243,
+      "cum_m": 3064.23
+    },
+    {
+      "lat": 40.4166291132447,
+      "lon": -3.689119732544386,
+      "cum_m": 3081.3
+    },
+    {
+      "lat": 40.41647772647328,
+      "lon": -3.691855755104848,
+      "cum_m": 3313.53
+    },
+    {
+      "lat": 40.41652771440701,
+      "lon": -3.692129862274131,
+      "cum_m": 3337.39
+    },
+    {
+      "lat": 40.41675804538593,
+      "lon": -3.692439704748049,
+      "cum_m": 3374.06
+    },
+    {
+      "lat": 40.41688325178961,
+      "lon": -3.692747803130285,
+      "cum_m": 3403.62
+    },
+    {
+      "lat": 40.41692332681476,
+      "lon": -3.692968451385532,
+      "cum_m": 3422.83
+    },
+    {
+      "lat": 40.41752823953016,
+      "lon": -3.692877339583469,
+      "cum_m": 3490.53
+    },
+    {
+      "lat": 40.41857124438571,
+      "lon": -3.692724868668955,
+      "cum_m": 3607.22
+    },
+    {
+      "lat": 40.41887869901728,
+      "lon": -3.692696289224235,
+      "cum_m": 3641.5
+    },
+    {
+      "lat": 40.41911814076455,
+      "lon": -3.692653751328079,
+      "cum_m": 3668.36
+    },
+    {
+      "lat": 40.4192878135914,
+      "lon": -3.692613438286494,
+      "cum_m": 3687.54
+    },
+    {
+      "lat": 40.41950897719035,
+      "lon": -3.692544281001196,
+      "cum_m": 3712.82
+    },
+    {
+      "lat": 40.4199703147936,
+      "lon": -3.692362600109215,
+      "cum_m": 3766.37
+    },
+    {
+      "lat": 40.42039448605184,
+      "lon": -3.692168545898654,
+      "cum_m": 3816.31
+    },
+    {
+      "lat": 40.42099645107193,
+      "lon": -3.691907304574831,
+      "cum_m": 3886.81
+    },
+    {
+      "lat": 40.42174877688651,
+      "lon": -3.691561632436877,
+      "cum_m": 3975.43
+    },
+    {
+      "lat": 40.42262009761183,
+      "lon": -3.69116960719369,
+      "cum_m": 4077.85
+    },
+    {
+      "lat": 40.42306129509504,
+      "lon": -3.690971748602129,
+      "cum_m": 4129.68
+    },
+    {
+      "lat": 40.42311327215148,
+      "lon": -3.691029778767402,
+      "cum_m": 4137.27
+    },
+    {
+      "lat": 40.42314714107695,
+      "lon": -3.691123889028246,
+      "cum_m": 4146.08
+    },
+    {
+      "lat": 40.42321116948455,
+      "lon": -3.691467615886113,
+      "cum_m": 4176.04
+    },
+    {
+      "lat": 40.42331059492172,
+      "lon": -3.691947307266,
+      "cum_m": 4218.12
+    },
+    {
+      "lat": 40.42345714867368,
+      "lon": -3.692611870684885,
+      "cum_m": 4276.69
+    },
+    {
+      "lat": 40.42365880773979,
+      "lon": -3.693457923895745,
+      "cum_m": 4351.73
+    },
+    {
+      "lat": 40.42382099571226,
+      "lon": -3.694203262520095,
+      "cum_m": 4417.35
+    },
+    {
+      "lat": 40.42390486254618,
+      "lon": -3.694542948320063,
+      "cum_m": 4447.58
+    },
+    {
+      "lat": 40.42397149614639,
+      "lon": -3.694719987563838,
+      "cum_m": 4464.3
+    },
+    {
+      "lat": 40.42401237722146,
+      "lon": -3.694820381835534,
+      "cum_m": 4473.94
+    },
+    {
+      "lat": 40.42410022901257,
+      "lon": -3.694942890644831,
+      "cum_m": 4488.18
+    },
+    {
+      "lat": 40.42449779391005,
+      "lon": -3.69539306468005,
+      "cum_m": 4546.55
+    },
+    {
+      "lat": 40.42487471525757,
+      "lon": -3.695840320068885,
+      "cum_m": 4603.03
+    },
+    {
+      "lat": 40.42528649759878,
+      "lon": -3.69630383492856,
+      "cum_m": 4663.33
+    },
+    {
+      "lat": 40.42540606059001,
+      "lon": -3.696431134999314,
+      "cum_m": 4680.44
+    },
+    {
+      "lat": 40.42548937063596,
+      "lon": -3.69655043319041,
+      "cum_m": 4694.14
+    },
+    {
+      "lat": 40.42589806823848,
+      "lon": -3.697155581156167,
+      "cum_m": 4762.62
+    },
+    {
+      "lat": 40.42624430788032,
+      "lon": -3.697571242304508,
+      "cum_m": 4814.78
+    },
+    {
+      "lat": 40.42633158404424,
+      "lon": -3.69767146568901,
+      "cum_m": 4827.67
+    },
+    {
+      "lat": 40.42640653546689,
+      "lon": -3.69775555260535,
+      "cum_m": 4838.63
+    },
+    {
+      "lat": 40.42667284910592,
+      "lon": -3.698145681004935,
+      "cum_m": 4882.98
+    },
+    {
+      "lat": 40.4271277784428,
+      "lon": -3.698797570308683,
+      "cum_m": 4957.84
+    },
+    {
+      "lat": 40.42729489335792,
+      "lon": -3.699001225277292,
+      "cum_m": 4983.19
+    },
+    {
+      "lat": 40.42739694073025,
+      "lon": -3.69914754086143,
+      "cum_m": 4999.98
+    },
+    {
+      "lat": 40.42746972165811,
+      "lon": -3.699192587718865,
+      "cum_m": 5008.93
+    },
+    {
+      "lat": 40.42767619732464,
+      "lon": -3.699237378714507,
+      "cum_m": 5032.2
+    },
+    {
+      "lat": 40.4281810159836,
+      "lon": -3.699350347385365,
+      "cum_m": 5089.14
+    },
+    {
+      "lat": 40.42870053767311,
+      "lon": -3.69946836854592,
+      "cum_m": 5147.77
+    },
+    {
+      "lat": 40.42952573688503,
+      "lon": -3.699704275368076,
+      "cum_m": 5241.67
+    },
+    {
+      "lat": 40.43042927690335,
+      "lon": -3.699956128415604,
+      "cum_m": 5344.38
+    },
+    {
+      "lat": 40.43061276049006,
+      "lon": -3.699993717644493,
+      "cum_m": 5365.03
+    },
+    {
+      "lat": 40.43073990048081,
+      "lon": -3.69984249563321,
+      "cum_m": 5384.1
+    },
+    {
+      "lat": 40.43235447292731,
+      "lon": -3.69788350854951,
+      "cum_m": 5628.48
+    },
+    {
+      "lat": 40.43245369484153,
+      "lon": -3.697830233927526,
+      "cum_m": 5640.4
+    },
+    {
+      "lat": 40.43252546169794,
+      "lon": -3.69777036893813,
+      "cum_m": 5649.86
+    },
+    {
+      "lat": 40.43264415288748,
+      "lon": -3.697736408282362,
+      "cum_m": 5663.36
+    },
+    {
+      "lat": 40.43274428772791,
+      "lon": -3.697730076469989,
+      "cum_m": 5674.51
+    },
+    {
+      "lat": 40.43857739715345,
+      "lon": -3.700334112074336,
+      "cum_m": 6359.54
+    },
+    {
+      "lat": 40.43953108704724,
+      "lon": -3.700712150347432,
+      "cum_m": 6470.31
+    },
+    {
+      "lat": 40.44119961268754,
+      "lon": -3.701422534712854,
+      "cum_m": 6665.34
+    },
+    {
+      "lat": 40.44194439435076,
+      "lon": -3.701750694398329,
+      "cum_m": 6752.69
+    },
+    {
+      "lat": 40.44263540153013,
+      "lon": -3.702040511294741,
+      "cum_m": 6833.34
+    },
+    {
+      "lat": 40.44417400608646,
+      "lon": -3.702710314647473,
+      "cum_m": 7013.57
+    },
+    {
+      "lat": 40.44596812378627,
+      "lon": -3.703461730070976,
+      "cum_m": 7222.96
+    },
+    {
+      "lat": 40.44664364909687,
+      "lon": -3.70373818535598,
+      "cum_m": 7301.63
+    },
+    {
+      "lat": 40.44674798028823,
+      "lon": -3.703714862525524,
+      "cum_m": 7313.4
+    },
+    {
+      "lat": 40.44683366391869,
+      "lon": -3.70364957437181,
+      "cum_m": 7324.41
+    },
+    {
+      "lat": 40.44695690745991,
+      "lon": -3.703601278548839,
+      "cum_m": 7338.71
+    },
+    {
+      "lat": 40.44706204809201,
+      "lon": -3.703600273951104,
+      "cum_m": 7350.4
+    },
+    {
+      "lat": 40.44717761102176,
+      "lon": -3.703674626412112,
+      "cum_m": 7364.71
+    },
+    {
+      "lat": 40.44722708855951,
+      "lon": -3.703779077621424,
+      "cum_m": 7375.12
+    },
+    {
+      "lat": 40.44724629828333,
+      "lon": -3.703952977952319,
+      "cum_m": 7389.99
+    },
+    {
+      "lat": 40.44721947965181,
+      "lon": -3.70408351981438,
+      "cum_m": 7401.43
+    },
+    {
+      "lat": 40.44716634951996,
+      "lon": -3.704194164333327,
+      "cum_m": 7412.51
+    },
+    {
+      "lat": 40.44706948820836,
+      "lon": -3.704275258290676,
+      "cum_m": 7425.28
+    },
+    {
+      "lat": 40.44694627196896,
+      "lon": -3.704286511881025,
+      "cum_m": 7439.01
+    },
+    {
+      "lat": 40.44685807279372,
+      "lon": -3.7042468124285,
+      "cum_m": 7449.38
+    },
+    {
+      "lat": 40.44675821028825,
+      "lon": -3.704138070387418,
+      "cum_m": 7463.8
+    },
+    {
+      "lat": 40.44668082461089,
+      "lon": -3.704083349736128,
+      "cum_m": 7473.57
+    },
+    {
+      "lat": 40.44660498920081,
+      "lon": -3.704025904466667,
+      "cum_m": 7483.3
+    },
+    {
+      "lat": 40.44651788555912,
+      "lon": -3.704000481271498,
+      "cum_m": 7493.22
+    },
+    {
+      "lat": 40.44572847056077,
+      "lon": -3.704046067097722,
+      "cum_m": 7581.09
+    }
+  ],
+  "stops": [
+    {
+      "index": 1,
+      "name": "aqui no tenemos parada y seguimos recto",
+      "lat": 40.39892565839435,
+      "lon": -3.670292832420504,
+      "cum_m": 205.61,
+      "offset_m": 2.02
+    },
+    {
+      "index": 2,
+      "name": "parada y seguimos de frente",
+      "lat": 40.39966503706816,
+      "lon": -3.671713743659923,
+      "cum_m": 351.32,
+      "offset_m": 0.53
+    },
+    {
+      "index": 3,
+      "name": "parada y seguimos recto",
+      "lat": 40.40152878307908,
+      "lon": -3.675240315149495,
+      "cum_m": 714.83,
+      "offset_m": 0.02
+    },
+    {
+      "index": 4,
+      "name": "parada y seguimos de frente",
+      "lat": 40.40304755764358,
+      "lon": -3.678062659999114,
+      "cum_m": 1007.46,
+      "offset_m": 1.23
+    },
+    {
+      "index": 5,
+      "name": "cuidado radar de semáforo seguimos recto y luego parada   cuidado radar de semáforo seguimos recto y luego parada",
+      "lat": 40.40410214789241,
+      "lon": -3.680251875546448,
+      "cum_m": 1226.99,
+      "offset_m": 2.28
+    },
+    {
+      "index": 6,
+      "name": "parada y seguimos recto y al pasar la gasolinera giramos a la derecha por alfonso 12",
+      "lat": 40.40555889602852,
+      "lon": -3.684737662666724,
+      "cum_m": 1640.61,
+      "offset_m": 2.46
+    },
+    {
+      "index": 8,
+      "name": "seguimos por el lateral por fuera del tunel y luego parada      seguimos por el lateral por fuera del tunel y luego parada",
+      "lat": 40.40799561683703,
+      "lon": -3.688581662474916,
+      "cum_m": 2113.88,
+      "offset_m": 0.52
+    },
+    {
+      "index": 9,
+      "name": "parada y seguimos recto y luego nos mantenemos en el carril izquierdo",
+      "lat": 40.41253089669772,
+      "lon": -3.688701792632697,
+      "cum_m": 2618.3,
+      "offset_m": 2.07
+    },
+    {
+      "index": 13,
+      "name": "parada junto al semaforo y seguimos de frente por el lateral del paseo de la castellana",
+      "lat": 40.4182554019504,
+      "lon": -3.692740631000395,
+      "cum_m": 3572.17,
+      "offset_m": 2.56
+    },
+    {
+      "index": 14,
+      "name": "seguimos recto por el lateral y luego parada",
+      "lat": 40.41952681441703,
+      "lon": -3.692532271711813,
+      "cum_m": 3715.01,
+      "offset_m": 0.4
+    },
+    {
+      "index": 16,
+      "name": "parada y seguimos recto",
+      "lat": 40.42337512243835,
+      "lon": -3.6923258556115,
+      "cum_m": 4250.9,
+      "offset_m": 2.02
+    },
+    {
+      "index": 17,
+      "name": "parada y seguimos de frente",
+      "lat": 40.42386639667237,
+      "lon": -3.694431257305796,
+      "cum_m": 4437.27,
+      "offset_m": 1.15
+    },
+    {
+      "index": 18,
+      "name": "parada y seguimos todo recto    parada y seguimos todo recto",
+      "lat": 40.42605682027839,
+      "lon": -3.697384524178128,
+      "cum_m": 4788.73,
+      "offset_m": 2.4
+    },
+    {
+      "index": 19,
+      "name": "paseguimos recto en dirección calle luchana y luego parada    seguimos recto en dirección calle luchana y luego parada",
+      "lat": 40.42817635805515,
+      "lon": -3.699366088672929,
+      "cum_m": 5088.85,
+      "offset_m": 1.4
+    },
+    {
+      "index": 20,
+      "name": "en el semáforo giramos a la derecha en dirección plaza de chamberi y luego parada   en el semáforo giramos a la derecha en dirección plaza de chamberi y luego parada",
+      "lat": 40.43016701020019,
+      "lon": -3.699907577153363,
+      "cum_m": 5315,
+      "offset_m": 2.03
+    },
+    {
+      "index": 22,
+      "name": "parada y seguimos todo recto   parada y seguimos todo recto",
+      "lat": 40.43431880804936,
+      "lon": -3.698474254917473,
+      "cum_m": 5860.54,
+      "offset_m": 3.31
+    },
+    {
+      "index": 23,
+      "name": "parada y seguimos todo recto",
+      "lat": 40.43604978452451,
+      "lon": -3.699187419062771,
+      "cum_m": 6062.2,
+      "offset_m": 1.47
+    },
+    {
+      "index": 25,
+      "name": "parada y seguimos recto",
+      "lat": 40.43943343407571,
+      "lon": -3.700651580614682,
+      "cum_m": 6458.43,
+      "offset_m": 1.77
+    },
+    {
+      "index": 26,
+      "name": "parada y seguimos de frente",
+      "lat": 40.44152735615362,
+      "lon": -3.701567022778356,
+      "cum_m": 6703.78,
+      "offset_m": 0.01
+    },
+    {
+      "index": 27,
+      "name": "parada y seguimos recto hasta glorieta de cuatro caminos    parada y seguimos recto hasta glorieta de cuatro caminos",
+      "lat": 40.44376119054038,
+      "lon": -3.702523366522362,
+      "cum_m": 6965.02,
+      "offset_m": 0.58
+    },
+    {
+      "index": 28,
+      "name": "seguimos recto y luego parada y en la glorieta de cuatro caminos hacemos un cambio de sentido      seguimos recto y luego parada y en la glorieta de cuatro caminos hacemos un cambio de sentido",
+      "lat": 40.44532460023029,
+      "lon": -3.702577213124719,
+      "cum_m": 7132.05,
+      "offset_m": 49.58
+    }
+  ],
+  "instructions": [
+    {
+      "index": 0,
+      "text": "línea 37 sentido cuatro caminos con desvío por covid sábado domingo y festivos            inicio y hacemos un cambio de sentido  en dirección avenida ciudad de barcelona",
+      "lat": 40.39804288875138,
+      "lon": -3.669123468971223,
+      "trigger_m": 55.04,
+      "offset_m": 7.7,
+      "audio": "audio/fa2d3fc37c62b869f8d4d7fd69fee7ef623b7e48973b3f50325299cc7e9aa390.mp3",
+      "audioSha256": "2ee55993f756da4237f339deb777d93e22a081e40e92246d20af1da8e0232197",
+      "kind": "instruction"
+    },
+    {
+      "index": 1,
+      "text": "aqui no tenemos parada y seguimos recto",
+      "lat": 40.39892565839435,
+      "lon": -3.670292832420504,
+      "trigger_m": 205.61,
+      "offset_m": 2.02,
+      "audio": "audio/26433018451a607435258b0b09fa9995068469955048d0199f844fb25574c1ec.mp3",
+      "audioSha256": "76b6eca68dc7c17f00bd2e255131feb69449d6a4ec5d1bfe026a060a24330c7a",
+      "kind": "stop"
+    },
+    {
+      "index": 2,
+      "text": "parada y seguimos de frente",
+      "lat": 40.39966503706816,
+      "lon": -3.671713743659923,
+      "trigger_m": 351.32,
+      "offset_m": 0.53,
+      "audio": "audio/73af79d976a32f2d9ad776219c8460be6d21a02131e438061bbc4de8aff3dcdd.mp3",
+      "audioSha256": "91ed0393e87615b093c538bba298d364089ed406eb347e9952ab768e71c7cba4",
+      "kind": "stop"
+    },
+    {
+      "index": 3,
+      "text": "parada y seguimos recto",
+      "lat": 40.40152878307908,
+      "lon": -3.675240315149495,
+      "trigger_m": 714.83,
+      "offset_m": 0.02,
+      "audio": "audio/53061d5ec3ef0fd688238393d69c6ecae3d491669a87b828141285c16296ff7b.mp3",
+      "audioSha256": "d33100744672a18270e991c0a058aa4cca3bced1c9623feb759d6e4c93d1d98d",
+      "kind": "stop"
+    },
+    {
+      "index": 4,
+      "text": "parada y seguimos de frente",
+      "lat": 40.40304755764358,
+      "lon": -3.678062659999114,
+      "trigger_m": 1007.46,
+      "offset_m": 1.23,
+      "audio": "audio/73af79d976a32f2d9ad776219c8460be6d21a02131e438061bbc4de8aff3dcdd.mp3",
+      "audioSha256": "91ed0393e87615b093c538bba298d364089ed406eb347e9952ab768e71c7cba4",
+      "kind": "stop"
+    },
+    {
+      "index": 5,
+      "text": "cuidado radar de semáforo seguimos recto y luego parada   cuidado radar de semáforo seguimos recto y luego parada",
+      "lat": 40.40410214789241,
+      "lon": -3.680251875546448,
+      "trigger_m": 1226.99,
+      "offset_m": 2.28,
+      "audio": "audio/31469e95dfd3644d8c2c5a6bc415029d0bbb35b3a2f0af153a040bb640451464.mp3",
+      "audioSha256": "890bb8279a408606309f977a97cab186323429918f40a19f8fc2b1fb97fd4b1a",
+      "kind": "stop"
+    },
+    {
+      "index": 6,
+      "text": "parada y seguimos recto y al pasar la gasolinera giramos a la derecha por alfonso 12",
+      "lat": 40.40555889602852,
+      "lon": -3.684737662666724,
+      "trigger_m": 1640.61,
+      "offset_m": 2.46,
+      "audio": "audio/875ad960661daa68540bb216862eabed2ac5e53b8fa0d434f32b17803f662be1.mp3",
+      "audioSha256": "042fa5e75eb5b63d910eef8278a4f938d1591429e34856a36099621cc7d26d90",
+      "kind": "stop"
+    },
+    {
+      "index": 7,
+      "text": "después de pasar la gasolinera giramos a la derecha por alfonso 12 inicio desvío por covid   después de pasar la gasolinera giramos a la derecha por alfonso 12 inicio desvío por covid",
+      "lat": 40.40657198797707,
+      "lon": -3.687696135161609,
+      "trigger_m": 1918.85,
+      "offset_m": 4.6,
+      "audio": "audio/fea967f56a6007e76a6948b5b7325b47a48f0fba42aeefc7272456e208c8a170.mp3",
+      "audioSha256": "845982c613963334a4bb82a24b690ecd86736f9fe37ec71cfeec416d0f01a3cd",
+      "kind": "instruction"
+    },
+    {
+      "index": 8,
+      "text": "seguimos por el lateral por fuera del tunel y luego parada      seguimos por el lateral por fuera del tunel y luego parada",
+      "lat": 40.40799561683703,
+      "lon": -3.688581662474916,
+      "trigger_m": 2113.88,
+      "offset_m": 0.52,
+      "audio": "audio/afe4c9f8ae1e4190e94a59d5ce930a73c3e38ab4a58f34a91ab328b5ce58155d.mp3",
+      "audioSha256": "ad7ccebb23118c11b0ad7cf00d801e5067b7851c94b0c4e22f909342f42ecd80",
+      "kind": "stop"
+    },
+    {
+      "index": 9,
+      "text": "parada y seguimos recto y luego nos mantenemos en el carril izquierdo",
+      "lat": 40.41253089669772,
+      "lon": -3.688701792632697,
+      "trigger_m": 2618.3,
+      "offset_m": 2.07,
+      "audio": "audio/3851419064aabf60315a6003814a80fdb011123f13b17c38d0ebd64aaae23ae3.mp3",
+      "audioSha256": "cb72b8856cd9bc82fe59b208c5b4e1366fd63556844465a426f7e72184f99b29",
+      "kind": "stop"
+    },
+    {
+      "index": 10,
+      "text": "seguimos recto y nos mantenemos en el carril izquierdo       seguimos recto y nos mantenemos en el carril izquierdo",
+      "lat": 40.41398026803569,
+      "lon": -3.688789942402141,
+      "trigger_m": 2779.62,
+      "offset_m": 0.02,
+      "audio": "audio/73171a7202fa7a9e68d81a2d974c2a5ec78131ac03474b2593b3f80821837f9f.mp3",
+      "audioSha256": "81855cd160cfff070f78ff89fabf8e470ec5ad7fda6c3a0fec92e500ed90092e",
+      "kind": "instruction"
+    },
+    {
+      "index": 11,
+      "text": "giramos a la izquierda y luego seguimos recto hasta lateral del paseo del prado      giramos a la izquierda y luego seguimos recto hasta el lateral del paseo del prado",
+      "lat": 40.41576856716537,
+      "lon": -3.688865367409321,
+      "trigger_m": 2978.2,
+      "offset_m": 3.11,
+      "audio": "audio/0e3eba3c7ba03cf4ac6f67f0b1a71ce3de37e90da32888e56b52a79f1f00beaf.mp3",
+      "audioSha256": "9a4d738019f28fd6f49d3d4b38089ebf02cc18cf33de1d6803c509896404045a",
+      "kind": "instruction"
+    },
+    {
+      "index": 12,
+      "text": "en la glorieta primera salida para seguir por el lateral del paseo del prado      en la glorieta primera salida para seguir por el lateral del paseo del prado",
+      "lat": 40.41647817200575,
+      "lon": -3.691456509756747,
+      "trigger_m": 3279.82,
+      "offset_m": 2.4,
+      "audio": "audio/870232c6e9509a610d99d56a2ec18058bcd1b8873d55212734edb08ec4416848.mp3",
+      "audioSha256": "28f691a6b75e9b02f8bd05067a4a8c25e27637f5a9e40a453d5292cf55683d9b",
+      "kind": "instruction"
+    },
+    {
+      "index": 13,
+      "text": "parada junto al semaforo y seguimos de frente por el lateral del paseo de la castellana",
+      "lat": 40.4182554019504,
+      "lon": -3.692740631000395,
+      "trigger_m": 3572.17,
+      "offset_m": 2.56,
+      "audio": "audio/c8dfdaf088fd2c8926223005c3f5de5e851a3cca831c5c4c54bef5a635e02a5f.mp3",
+      "audioSha256": "6b397aae395e174591a1df26170bc3cc64759745aafabb2f73bd2005c2f1c949",
+      "kind": "stop"
+    },
+    {
+      "index": 14,
+      "text": "seguimos recto por el lateral y luego parada",
+      "lat": 40.41952681441703,
+      "lon": -3.692532271711813,
+      "trigger_m": 3715.01,
+      "offset_m": 0.4,
+      "audio": "audio/e35939c67886d0543304145510451c4b20e0b5401f1542a1fe718fe531e4b099.mp3",
+      "audioSha256": "4fe0147c6ce081fa616978ce5d29d8ca9f3da79d60d9df90b27f5bc4779eb948",
+      "kind": "stop"
+    },
+    {
+      "index": 15,
+      "text": "giramos a la izquierda",
+      "lat": 40.42268084570284,
+      "lon": -3.691180983000126,
+      "trigger_m": 4083.93,
+      "offset_m": 3.09,
+      "audio": "audio/9f745de3910c02737f00db09860e22c9968964606a834970803f100ea5a7a11f.mp3",
+      "audioSha256": "ae8a02ae3a7727f100b881ddf859118532c115dab0f14c29b7b887ac8388870e",
+      "kind": "instruction"
+    },
+    {
+      "index": 16,
+      "text": "parada y seguimos recto",
+      "lat": 40.42337512243835,
+      "lon": -3.6923258556115,
+      "trigger_m": 4250.9,
+      "offset_m": 2.02,
+      "audio": "audio/53061d5ec3ef0fd688238393d69c6ecae3d491669a87b828141285c16296ff7b.mp3",
+      "audioSha256": "d33100744672a18270e991c0a058aa4cca3bced1c9623feb759d6e4c93d1d98d",
+      "kind": "stop"
+    },
+    {
+      "index": 17,
+      "text": "parada y seguimos de frente",
+      "lat": 40.42386639667237,
+      "lon": -3.694431257305796,
+      "trigger_m": 4437.27,
+      "offset_m": 1.15,
+      "audio": "audio/73af79d976a32f2d9ad776219c8460be6d21a02131e438061bbc4de8aff3dcdd.mp3",
+      "audioSha256": "91ed0393e87615b093c538bba298d364089ed406eb347e9952ab768e71c7cba4",
+      "kind": "stop"
+    },
+    {
+      "index": 18,
+      "text": "parada y seguimos todo recto    parada y seguimos todo recto",
+      "lat": 40.42605682027839,
+      "lon": -3.697384524178128,
+      "trigger_m": 4788.73,
+      "offset_m": 2.4,
+      "audio": "audio/d956933dc005e531759d46a43573e929779390b6651456772a12773de40f718a.mp3",
+      "audioSha256": "808868ccb423709090eb29cb0eb10f921edfb6ef8d25634eb8cff23c9dd13e2d",
+      "kind": "stop"
+    },
+    {
+      "index": 19,
+      "text": "paseguimos recto en dirección calle luchana y luego parada    seguimos recto en dirección calle luchana y luego parada",
+      "lat": 40.42817635805515,
+      "lon": -3.699366088672929,
+      "trigger_m": 5088.85,
+      "offset_m": 1.4,
+      "audio": "audio/e8a129420c6ffe785b07e55fd586e62e909c69e8682b8658aa31fa76a45866c2.mp3",
+      "audioSha256": "44b971e97d8c9463a5d185d9420d635236e862831df6f241c448815fb894a5d0",
+      "kind": "stop"
+    },
+    {
+      "index": 20,
+      "text": "en el semáforo giramos a la derecha en dirección plaza de chamberi y luego parada   en el semáforo giramos a la derecha en dirección plaza de chamberi y luego parada",
+      "lat": 40.43016701020019,
+      "lon": -3.699907577153363,
+      "trigger_m": 5315,
+      "offset_m": 2.03,
+      "audio": "audio/71b1f12904893cd94fc067fba2b18a03db1cad14e6a35d393acf3a95f7c571b3.mp3",
+      "audioSha256": "49d5e0ab1dfa1f28b06f879b7ac263f5a2ebd4cf4391d71cde04e76fdbab2077",
+      "kind": "stop"
+    },
+    {
+      "index": 21,
+      "text": "nos mantenemos en el carríl izquierdo para luego para luego en el semáforo girar a la izquierda    nos mantenemos en el carríl izquierdo para luego en el semáforo girar a la izquierda",
+      "lat": 40.43184499166811,
+      "lon": -3.698451770783339,
+      "trigger_m": 5554.23,
+      "offset_m": 3.1,
+      "audio": "audio/77c4f1f7ff691935fa852d422ba0ac29ba9a06826c54ccbde50e3161192f489f.mp3",
+      "audioSha256": "1fd5c9931e74a1adb0c97c8c0a6f347bbaa9001a87d29dfe01ec4367dd355cb3",
+      "kind": "instruction"
+    },
+    {
+      "index": 22,
+      "text": "parada y seguimos todo recto   parada y seguimos todo recto",
+      "lat": 40.43431880804936,
+      "lon": -3.698474254917473,
+      "trigger_m": 5860.54,
+      "offset_m": 3.31,
+      "audio": "audio/d956933dc005e531759d46a43573e929779390b6651456772a12773de40f718a.mp3",
+      "audioSha256": "808868ccb423709090eb29cb0eb10f921edfb6ef8d25634eb8cff23c9dd13e2d",
+      "kind": "stop"
+    },
+    {
+      "index": 23,
+      "text": "parada y seguimos todo recto",
+      "lat": 40.43604978452451,
+      "lon": -3.699187419062771,
+      "trigger_m": 6062.2,
+      "offset_m": 1.47,
+      "audio": "audio/e1ca3c5814270e4d78abff3ab6c6c344218594fa4bf69440d29f8e714e3050ac.mp3",
+      "audioSha256": "bff006d612f7aecedbdde581ce804e20d1af3a89fa2fcca2c8ae053462c47468",
+      "kind": "stop"
+    },
+    {
+      "index": 24,
+      "text": "seguimos todo recto",
+      "lat": 40.43805648131976,
+      "lon": -3.700120828759967,
+      "trigger_m": 6298.89,
+      "offset_m": 1.54,
+      "audio": "audio/4f412ae36ef219635594542ffb53744995f73a8be2b45538c74f57f2d94ed6be.mp3",
+      "audioSha256": "953beae685f4246610c244498229c33f4680c4cc5f001f1eb5ebbd1d67397892",
+      "kind": "instruction"
+    },
+    {
+      "index": 25,
+      "text": "parada y seguimos recto",
+      "lat": 40.43943343407571,
+      "lon": -3.700651580614682,
+      "trigger_m": 6458.43,
+      "offset_m": 1.77,
+      "audio": "audio/53061d5ec3ef0fd688238393d69c6ecae3d491669a87b828141285c16296ff7b.mp3",
+      "audioSha256": "d33100744672a18270e991c0a058aa4cca3bced1c9623feb759d6e4c93d1d98d",
+      "kind": "stop"
+    },
+    {
+      "index": 26,
+      "text": "parada y seguimos de frente",
+      "lat": 40.44152735615362,
+      "lon": -3.701567022778356,
+      "trigger_m": 6703.78,
+      "offset_m": 0.01,
+      "audio": "audio/73af79d976a32f2d9ad776219c8460be6d21a02131e438061bbc4de8aff3dcdd.mp3",
+      "audioSha256": "91ed0393e87615b093c538bba298d364089ed406eb347e9952ab768e71c7cba4",
+      "kind": "stop"
+    },
+    {
+      "index": 27,
+      "text": "parada y seguimos recto hasta glorieta de cuatro caminos    parada y seguimos recto hasta glorieta de cuatro caminos",
+      "lat": 40.44376119054038,
+      "lon": -3.702523366522362,
+      "trigger_m": 6965.02,
+      "offset_m": 0.58,
+      "audio": "audio/a10d6275a9bb4642e227c7f29d8cc495bd7b942c96d6bc64ca44e9b7d915bebb.mp3",
+      "audioSha256": "d3128aa9bdb9c8679f8c0118eb63a18c70279fd603f87f706dd0f890e0ab9411",
+      "kind": "stop"
+    },
+    {
+      "index": 28,
+      "text": "seguimos recto y luego parada y en la glorieta de cuatro caminos hacemos un cambio de sentido      seguimos recto y luego parada y en la glorieta de cuatro caminos hacemos un cambio de sentido",
+      "lat": 40.44532460023029,
+      "lon": -3.702577213124719,
+      "trigger_m": 7132.05,
+      "offset_m": 49.58,
+      "audio": "audio/14d58b9f484a0eff1d0b65b25d2a5f90ca14088a44bd0675afec985b63eb9ed0.mp3",
+      "audioSha256": "48ed026829304424e46510427ee80d86ed8f7813bf82b5009e64c3c0ed65e862",
+      "kind": "stop"
+    },
+    {
+      "index": 29,
+      "text": "fín de línea en bravo murillo junto a la iglesia       saludos de Mariano",
+      "lat": 40.44575958821167,
+      "lon": -3.704727641589887,
+      "trigger_m": 7580.17,
+      "offset_m": 57.77,
+      "audio": "audio/8b3f60d2673fa6861cdffc0eae92347dcae52dff048933cf1caaaf7beeafd1c4.mp3",
+      "audioSha256": "dad1ecf58dee38f871f3172f30e28cfa67fa78f633835de130da332bfa4a1a55",
+      "kind": "instruction"
+    },
+    {
+      "index": 30,
+      "text": "en la glorieta hacemos un cambio de sentido para finalizar la línea en bravo murillo junto a la iglesia    en la glorieta hacemos un cambio de sentido para finalizar la línea en bravo murillo junto a la iglesia",
+      "lat": 40.44655101062964,
+      "lon": -3.703737322672516,
+      "trigger_m": 7581.09,
+      "offset_m": 95.12,
+      "audio": "audio/5a3881e191b578f03f80166dfc3c286b4d24020a6ec769017ded2943f3e0bf57.mp3",
+      "audioSha256": "6a4b6fe7be3d831d76e7fe35ce5f03ae3689a0ec9fb92a01245e4734cc76423c",
+      "kind": "instruction"
+    }
+  ],
+  "warnings": [
+    "Instrucción 28 a 49.58 m de la polilínea: \"seguimos recto y luego parada y en la glorieta de cuatro caminos hacemos un camb\"",
+    "Instrucción 29 a 57.77 m de la polilínea: \"fín de línea en bravo murillo junto a la iglesia       saludos de Mariano\"",
+    "Instrucción 30 a 95.12 m de la polilínea: \"en la glorieta hacemos un cambio de sentido para finalizar la línea en bravo mur\"",
+    "Salto de 429 m entre vértices 27 y 28",
+    "Salto de 685 m entre vértices 87 y 88"
+  ]
+}
